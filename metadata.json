@@ -1,0 +1,6 @@
+{
+  "name": "Baraya — Chatbot Basa Sunda",
+  "description": "Aplikasi chatbot AI anu ngobrol sapinuhna dina Basa Sunda nu ramah, santai, jeung sopan kalawan pilihan gaya basa Loma jeung Lemes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
